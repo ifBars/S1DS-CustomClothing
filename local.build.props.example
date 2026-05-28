@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  S1DS-CustomClothing local build configuration.
+
+  Copy this file to local.build.props and fill in your local paths.
+  local.build.props is git-ignored and should not be committed.
+-->
+<Project>
+  <PropertyGroup>
+    <!-- Path to a built DedicatedServerMod bin directory. -->
+    <S1DSApiPath>/path/to/DedicatedServerMod/bin</S1DSApiPath>
+
+    <!-- Schedule I Mono client and dedicated server install paths. -->
+    <MonoClientGamePath>/path/to/Schedule I</MonoClientGamePath>
+    <MonoServerGamePath>/path/to/Schedule I</MonoServerGamePath>
+
+    <!-- Optional local S1API.Forked assembly instead of the NuGet package. -->
+    <!-- <UseLocalS1APIForked>true</UseLocalS1APIForked> -->
+    <!-- <LocalS1APIForkedPath>/path/to/S1API.Forked.dll</LocalS1APIForkedPath> -->
+
+    <!-- Optional deployment destinations. Defaults to each install's Mods folder. -->
+    <!-- <ClientDeploymentPath>/path/to/client/Mods</ClientDeploymentPath> -->
+    <!-- <ServerDeploymentPath>/path/to/server/Mods</ServerDeploymentPath> -->
+  </PropertyGroup>
+</Project>
